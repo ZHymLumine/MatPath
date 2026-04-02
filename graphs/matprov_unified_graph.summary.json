@@ -1,0 +1,21 @@
+{
+  "records": 2367,
+  "num_nodes": 15113,
+  "num_edges": 24827,
+  "num_material_nodes_raw": 20557,
+  "num_tool_nodes_raw": 4739,
+  "num_activity_nodes_raw": 11739,
+  "num_material_nodes": 7390,
+  "num_tool_nodes": 1955,
+  "num_activity_nodes": 5768,
+  "num_usage_edges": 24105,
+  "num_generation_edges": 11702,
+  "num_dangling_usage_edges": 0,
+  "num_dangling_generation_edges": 0,
+  "num_invalid_graph_records": 0,
+  "num_precursor_entities": 7067,
+  "num_intermediate_entities": 1452,
+  "num_product_entities": 775,
+  "num_isolated_entities": 51,
+  "num_schema_matprov_properties": 41
+}

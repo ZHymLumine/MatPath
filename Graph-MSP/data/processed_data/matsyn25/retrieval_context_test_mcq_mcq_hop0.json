@@ -1,0 +1,308 @@
+{"context": "Center node: name: Sodium hydroxide (NaOH). entity_role: precursor. concentration: NaOH. mass: 5 M solution used for ash removal. "}
+{"context": "Center node: name: Nickel nitrate hexahydrate. entity_role: precursor. purity: 98%. concentration: Ni(NO3)26H2O. mass: 0.6 mmol. "}
+{"context": "Center node: name: N,N-dimethylformamide (DMF). entity_role: precursor. purity: AP. concentration: C3H7NO. mass: 200 mL. "}
+{"context": "Center node: name: N-hydroxysuccinimide. entity_role: precursor. purity: analytical grade. mass: 24 mg. "}
+{"context": "Center node: name: Molybdenum dioxide. entity_role: precursor. purity: Reagent grade. concentration: MoO2. "}
+{"context": "Center node: name: De - ionized (DI) water. entity_role: precursor. concentration: H2O. "}
+{"context": "Center node: name: Acetone. entity_role: precursor. concentration: C3H6O. "}
+{"context": "Center node: name: N,N-dimethylformamide (DMF). entity_role: precursor. purity: AP. concentration: C3H7NO. mass: 200 mL. "}
+{"context": "Center node: name: Phosphoric acid (H3PO4). entity_role: precursor. purity: 85%. concentration: H3PO4. mass: Two different molar amounts used: 2.210-3 mol or 2.210-2 mol, equivalent to 0.5 or 5 wt% in the spun solution. "}
+{"context": "Center node: name: H2PtCl6 solution. entity_role: precursor. purity: 19.308 mmol L-1, 1 g H2PtCl6/100 mL. concentration: H2PtCl6. mass: 2 mL. "}
+{"context": "Center node: name: Poly - methyl methacrylate (PMMA). entity_role: precursor. concentration: (C5O2H8)\u2099. "}
+{"context": "Center node: name: Copper nitrate. entity_role: precursor. purity: 99.99%. concentration: Cu(NO3)23H2O. mass: a few grams (at molar ratio 1:20), molar ratios 1:20, 2:20, 3:20, 5:20 with KOH. "}
+{"context": "Center node: name: Polyvinylidene fluoride (PVDF). entity_role: precursor. purity: Analytical grade. concentration: (C2H2F2)n. mass: 5 wt%. "}
+{"context": "Center node: name: ultra - pure water. entity_role: precursor. purity: ultra - pure. concentration: H2O. mass: 10 mL. "}
+{"context": "Center node: name: Ab of P4. entity_role: precursor. purity: 8 \u03bcgmL-1. mass: 5 \u03bcL. "}
+{"context": "Center node: name: Sodium dodecylbenzenesulfonate (SDBS). entity_role: precursor. purity: >90.0%. concentration: C18H29NaO3S. mass: 0.2100 g. "}
+{"context": "Center node: name: Toluene. entity_role: precursor. mass: 10 mL. "}
+{"context": "Center node: name: Citric acid. entity_role: precursor. concentration: C6H8O7. "}
+{"context": "Center node: name: Sodium molybdate dihydrate. entity_role: precursor. concentration: Na2MoO4  2H2O. mass: 6.05 mg/ml, 25 mM (in precursor solution). "}
+{"context": "Center node: name: N719 ethanol solution. entity_role: precursor. purity: 0.3 mM. form: Solution. "}
+{"context": "Center node: name: High - purity Cu(100) single - crystal substrate. entity_role: precursor. purity: High - purity. form: Substrate. concentration: Cu. "}
+{"context": "Center node: name: Nickel chloride hexahydrate (NiCl26H2O). entity_role: precursor. concentration: NiCl26H2O. mass: 20 g. "}
+{"context": "Center node: name: Graphene oxide (GO). entity_role: precursor. mass: 0.01 g (for melon - rGO composite films). "}
+{"context": "Center node: name: Polyethylene oxide (PEO). entity_role: precursor. purity: Analytical grade. mass: 0.02 g. "}
+{"context": "Center node: name: Sonicate the NF in 3.0 M HCl solution for 5 min.. duration: 5 min. atmosphere: 3.0 M HCl solution. "}
+{"context": "Center node: name: Introduce hydrocarbon (either cyclohexane under static feedstock conditions at 10 kPa or acetylene/argon under flowing conditions at 100 kPa, 600 sccm). atmosphere: cyclohexane; acetylene/argon. pressure: 10 kPa; 100 kPa. "}
+{"context": "Center node: name: Prepare Ag(111) and Au(111) substrates by repeated Ar - ion sputtering and annealing (500 C) cycles.. temperature: 500 C. "}
+{"context": "Center node: name: Store the resulting products at - 20 C until further use.. temperature: -20 C. "}
+{"context": "Center node: name: Conduct a low - temperature phosphating process to transform the NiO to nanometric Ni5P4 clusters on the NiCo2O4 surface.. temperature: low - temperature. "}
+{"context": "Center node: name: Ultrasonicate the mixture to overcome the van der Waals interactions in layered bulk materials and exfoliate them into 2D nanomaterials.. "}
+{"context": "Center node: name: Carbonize the precursor (MSN/PA) in a tube furnace at 600 C and 900 C under the protection of N2 for 4 and 1 h subsequently, followed by cooling down naturally to room temperature. temperature: 600 C; 900 C. duration: 4 h; 1 h. atmosphere: N2. "}
+{"context": "Center node: name: Prepare nanofiller/MAPP master batch by solution blending. "}
+{"context": "Center node: name: Add H2SO4 and incubate the solution for 1 min at room temperature.. temperature: room temperature. duration: 1 min. "}
+{"context": "Center node: name: Deposit a metallic film (e.g., Ni, Cu) on the targeted substrate. "}
+{"context": "Center node: name: For PTI membranes with m - PBI chains as spacers, add m - PBI (0.06 mg/ml) to the coating suspension with a PTI/m - PBI ratio of 16:84 in the coating suspension.. "}
+{"context": "Center node: name: Add 0.5 g of PVP and stir for 30 min.. duration: 30 min. "}
+{"context": "Center node: name: Add FeSO4 (0.810 - 5 mol) and FGO (5 mg) in 6 mL of DI water. atmosphere: DI water. "}
+{"context": "Center node: name: For ZA - 5: Use an aqueous solution of a stearic acid sodium salt and carbon nanotubes as additives during the precipitation of the nanohybrid, and use urea and polyvinyl alcohol as a pH - controller and a binder respectively.. atmosphere: aqueous solution. "}
+{"context": "Center node: name: Stir the mixed solution for 24 h at room temperature, centrifuge with DI water several times and dry in vacuum at 60\u2103 overnight to get Fe,Ni and Mo compounds named Fe3+NiMo.. temperature: room temperature; 60\u2103. duration: 24 h; overnight. atmosphere: DI water. pressure: vacuum. "}
+{"context": "Center node: name: Prepare a silicon substrate with 90 nm SiO2 layer. "}
+{"context": "Center node: name: Treat the dispersion at 60\u2103 for 3 h. temperature: 60\u2103. duration: 3 h. "}
+{"context": "Center node: name: Disperse 17 mg of In2O3 solid into 20 mL of distilled water and stir well, then add 5 ml of K2PtCl4 (1 g/100 ml) and sonicate for 30 minutes. duration: 30 minutes. atmosphere: distilled water. "}
+{"context": "Center node: name: Add AgNO3 (0.0021 g, 0.25 mmol) and Na3C6H5O7 (0.0037 g, 0.25 mmol) to the GCN solution under agitation.. atmosphere: GCN solution. "}
+{"context": "Center node: name: Disperse the desired weight proportions of CuO NSs and CNTs in 20 ml of xylene with a magnetic stirrer for 30 min, followed by sonication for 60 min.. duration: 30 min; 60 min. atmosphere: xylene. "}
+{"context": "Center node: name: Quench the reactive substances remaining in the flask by adding 5 ml of H2O2.. "}
+{"context": "Center node: name: Anneal the dried white powder at 700\u2103 for 6 h in air. temperature: 700\u2103. duration: 6 h. atmosphere: air. "}
+{"context": "Center node: name: Perform HTL of wastewater - grown filamentous microalgae in a 1.8 L model 4572 stainless steel batch reactor at an algal solid loading of 10 wt.%, 350 C, and 30 min holding time to obtain untreated hydrochar (U_char). temperature: 350 C. duration: 30 min. "}
+{"context": "Center node: name: Put the collected white powders in a porcelain boat and calcinate at 300 C for 2 h, at a heating rate of 2 C/min.. temperature: 300 C. duration: 2 h. "}
+{"context": "Center node: name: Transfer the graphene using isopropyl alcohol onto a 2000 - mesh, ultrafine copper grid.. atmosphere: isopropyl alcohol. "}
+{"context": "Center node: name: Subject the cleaned NF to hydrothermal surface oxidation in an aqueous NaOH solution containing 50 L of H2O2 to form Ni(OH)2/NF. atmosphere: aqueous NaOH solution. "}
+{"context": "Center node: name: Mix 184 ml alcohol, 8 mL deionized (DI) water and 8 mL ammonium hydroxide homogeneously in a three - neck flask. "}
+{"context": "Center node: name: Treat the solution mixture through a hydrothermal method at 200 C for 10 h in the Teflon - lined autoclave.. temperature: 200 C. duration: 10 h. "}
+{"context": "Center node: name: Use an MD integrated with the ABF method in the Colvars module of NAMD 2.12 to compute the potential of mean force (PMF) to obtain the free energies G(Z) along a transition coordinate (Z).. "}
+{"context": "Center node: name: Perform LSV with a scan rate of 50 mV s\u22121 using a CHI 660E electrochemical workstation in a N2 - or CO2 - saturated electrolyte.. atmosphere: N2 - or CO2 - saturated electrolyte. "}
+{"context": "Center node: name: For N - doped graphene, introduce NH3 into the growth atmosphere. atmosphere: growth atmosphere. "}
+{"context": "Center node: name: Use several washing and centrifugation cycles to remove any impurities.. "}
+{"context": "Center node: name: Soak the substrates in piranha solution (a mixture of concentrated sulfuric acid and 30% hydrogen peroxide with a volume ratio of 3:1) overnight to further improve their hydrophilicity.. duration: overnight. atmosphere: piranha solution. "}
+{"context": "Center node: name: Obtain porous graphene sheet with wavy shape after removing PMMA in hot acetone at 50 C.. temperature: 50 C. atmosphere: acetone. "}
+{"context": "Center node: name: Place the flask in an oil bath at 95C for 30 min.. temperature: 95C. duration: 30 min. atmosphere: oil bath. "}
+{"context": "Center node: name: Pour the mixture into 450 mL of methanol and place in an ice - bath for 48 h to form white small crystals of Na4SnS414H2O. duration: 48 h. atmosphere: methanol; ice - bath. "}
+{"context": "Center node: name: Ultrasonicate the mixed system for 1 hour.. duration: 1 hour. "}
+{"context": "Center node: name: Heat the solution up to 250 - 300 C and gradually add 20 g of HDPE pieces with continuous stirring until they completely dissolve.. temperature: 250 - 300 C. atmosphere: solution. "}
+{"context": "Center node: name: Mix 1.5 g of DCD, 0.025 g of NH4VO3 and 0.3 g of Co(NO3)26H2O evenly by hand grinding for 30 minutes.. duration: 30 minutes. "}
+{"context": "Center node: name: Add 10 \u03bcL of triethylamine into the dispersion under quick stirring.. "}
+{"context": "Center node: name: Slowly add 60 mg of Se powder into 5 mL of N2H4H2O to form a clear solution, then add it dropwise into the Co\u2212OH\u2212urea dispersion under intense stirring.. atmosphere: N2H4H2O. "}
+{"context": "Center node: name: Rinse the TiCl4 - treated substrates with D.I. water and heat to 500 C for 30 min.. temperature: 500 C. duration: 30 min. atmosphere: D.I. water. "}
+{"context": "Center node: name: Perform a hydrothermal reaction under an auto - generated pressure at 180 - 200 C for 24 h in an electric oven.. temperature: 180 - 200 C. duration: 24 h. pressure: auto - generated pressure. "}
+{"context": "Center node: name: Synthesize SACNT arrays on 4 - inch silicon wafers by chemical vapor deposition. "}
+{"context": "Center node: name: Place the Ti3C2Tx in a quartz pipe furnace. "}
+{"context": "Center node: name: Conduct CVD synthesis at temperatures between 875 and 325 C for reaction times between 1 h and 10 s. temperature: between 875 and 325 C. duration: between 1 h and 10 s. "}
+{"context": "Center node: name: Disperse 200 mg GO in 80 ml DI water and sonicate for 1 h.. duration: 1 h. atmosphere: DI water. "}
+{"context": "Center node: name: Separate the yellow precipitate and wash it with DI water five times.. atmosphere: DI water. "}
+{"context": "Center node: name: Exfoliate the synthesized graphite oxide powder in a 0.067 M pH = 8 phosphate buffer solution (PBS) by ultrasonication for 3 h to form a homogeneous GO dispersion.. duration: 3 h. atmosphere: 0.067 M pH = 8 phosphate buffer solution (PBS). "}
+{"context": "Center node: name: Use several washing and centrifugation cycles to remove any impurities.. "}
+{"context": "Center node: name: Prepare single - and few - layer graphene microscale films by mechanical exfoliation of Kish graphite onto a silicon substrate having 300 nm of thermal oxide.. "}
+{"context": "Center node: name: Dry the precipitate at 60 C.. temperature: 60 C. "}
+{"context": "Center node: name: Stack another copper foil with monolayer graphene on the graphene/PMMA film.. "}
+{"context": "Center node: name: Purge the system with Ar, then heat the furnace to 200 C in 20 min under the protection of Ar/H2 (Ar flow rate: 300 mL min\u22121, H2 flow rate: 60 mL min\u22121) and keep at 200 C for 1 h.. temperature: 200 C. duration: 20 min; 1 h. atmosphere: Ar/H2 (Ar flow rate: 300 mL min\u22121, H2 flow rate: 60 mL min\u22121). "}
+{"context": "Center node: name: Wash off the loosely bounded Ab. "}
+{"context": "Center node: name: Dry the nanocomposites in a vacuum under 70 oC for overnight.. temperature: 70 oC. duration: overnight. pressure: vacuum. "}
+{"context": "Center node: name: Prepare an ice - bath.. "}
+{"context": "Center node: name: Bubble N2 gas to the surface of the cathode (MoN NA/CC).. "}
+{"context": "Center node: name: Electro - etch the carbon cloth by a direct - current power with constant voltage at 4.0 V in 0.05 M Na3C6H5O7 solution at 40C for 12 h. temperature: 40C. duration: 12 h. atmosphere: 0.05 M Na3C6H5O7 solution. "}
+{"context": "Center node: name: Drop - cast Co - TiO2 to the Si wafer (6 in.). "}
+{"context": "Center node: name: Add PEI solution to the alpha - lipoic acid solution and incubate overnight.. duration: overnight. "}
+{"context": "Center node: name: Sonicate the obtained graphite oxide after dispersing it in water to obtain GO sheets.. atmosphere: water. "}
+{"context": "Center node: name: Mix PCA uniformly with methanol to dissolve PCA into molecular entities. atmosphere: methanol. "}
+{"context": "Center node: name: Dry the product at 60C.. temperature: 60C. "}
+{"context": "Center node: name: Pre - carbonize pristine poplar anthers at 400 C for 1 h in a nitrogen flow (50 mL min-1). temperature: 400 C. duration: 1 h. atmosphere: nitrogen flow (50 mL min-1). "}
+{"context": "Center node: name: Alternately stir 1.0 g of K0.8Ti2\u208bxCoxO4 powder in 1.0 m HCl solution (100 mL) and deionized water for 12 h with repeating three cycles to obtain H0.8Ti2\u208bxCoxO4. duration: 12 h. atmosphere: HCl solution; deionized water. "}
+{"context": "Center node: name: Remove the excessive EDC/NHS by rinsing with PBS (pH 7.4). atmosphere: PBS (pH 7.4). "}
+{"context": "Center node: name: After VSe2 nanosheet formation, upon cooling, add a mixture of OLA (9 mL) and I - DDT (1 mL) to remove the Se residues. Collect the precipitated VSe2 nanosheets by centrifugation. Wash the nanosheets twice with a mixture of CHCl3 and C2H5OH (V:V, 1:3). Dry the final precipitates overnight in a vacuum oven.. duration: overnight. atmosphere: mixture of OLA and I - DDT; mixture of CHCl3 and C2H5OH (V:V, 1:3); vacuum oven. "}
+{"context": "Center node: name: Deposit the mesoporous TiO2 layer by screen - printing TiO2 nanoparticle paste (1wt%) followed by heating at 125 C (10 min), 325 C (10 min), 375 C (10 min), 450 C (15 min), 500 C (30 min).. temperature: 125 C; 325 C; 375 C; 450 C; 500 C. duration: 10 min; 15 min; 30 min. "}
+{"context": "Center node: name: React the lithiated MoS2 with water to generate H2 gas and expand the MoS2 layers. "}
+{"context": "Center node: name: Fill the chamber with Ar gas at a pressure of 0.1 - 0.15 mbar.. pressure: 0.1 - 0.15 mbar. "}
+{"context": "Center node: name: Dissolve 0.005 mol thiourea and the mixture of NiCl26H2O and (NH4)6Mo7O244H2O (0.3 mmol) with 0:3 and 2:3 into 30 mL of distilled water.. atmosphere: distilled water. "}
+{"context": "Center node: name: Purify the PbS CQDs by precipitation using acetone.. atmosphere: acetone. "}
+{"context": "Center node: name: Generate force field parameters for the adsorbates according to the CHARMM General Force Field (CGenFF) parameters with the ParamChem Web interface. Further refine the parameters for compounds with penalty scores of >10 using the Force Field Toolkit (ffTK).. "}
+{"context": "Center node: name: Collect the suspension (non - precipitation) of the solution, spin coat it onto FTO/glass substrates at 500 rpm for 30 s, and then dry at 150 C for 30 min to prepare melon seed - layer - coated FTO/glass substrates.. temperature: 150 C. duration: 30 s; 30 min. "}
+{"context": "Center node: name: Apply a series of cyclic voltammetry scans at a sweep rate of 5 mV s-1 for 2, 4, 6, and 8 cycles with a voltage window of \u22121.2\u20130.2 V vs SCE. "}
+{"context": "Center node: name: Add 3 mmol of thiourea drop - wise to the above solution under vigorous stirring after a green solution is formed.. "}
+{"context": "Center node: name: Grow graphene on a Ni foil via chemical vapor deposition.. "}
+{"context": "Center node: name: Synthesize nanospindles and nanospheres TiO2 according to Ref. [37]. "}
+{"context": "Center node: name: Adjust solution pH with 1.0 m NaOH to 11.0.. "}
+{"context": "Center node: name: Transfer the solution into a Teflon - lined autoclave of 50.0 mL volume, seal it and maintain at 160 C for 12 h.. temperature: 160 C. duration: 12 h. "}
+{"context": "Center node: name: Disperse 1 g of Na - rectorite into 200 mL of RhB (2000 mg/L) solution under magnetic stirring for 15 min.. duration: 15 min. atmosphere: RhB solution. "}
+{"context": "Center node: name: Transfer the solution into a Teflon - lined stainless autoclave and place the electro - etched CC (2 cm  4 cm) in the autoclave. "}
+{"context": "Center node: name: Load PEOT/PBT pellets in the reservoir and melt at a temperature of 195 C or 220 C.. temperature: 195 C or 220 C. "}
+{"context": "Center node: name: Place the cleaned wafer on a substrate holder. "}
+{"context": "Center node: name: Dilute the solution obtained after exfoliation and purification, containing a PTI nanosheet concentration of 0.14  0.06 mg/ml, with more DMAc.. atmosphere: DMAc. "}
+{"context": "Center node: name: Dip the substrate in deionized (DI) water heated to ~60 C to dissolve the sacrificial layer and release the ALD films as nanosheets randomly dispersed in aqueous solution. temperature: ~60 C. atmosphere: deionized water. "}
+{"context": "Center node: name: Cool the autoclave to room temperature naturally.. temperature: room temperature. "}
+{"context": "Center node: name: Sonicate the electrode successively in 1:1 nitric acid, acetone, and doubly distilled water, then allow it to dry under N2.. atmosphere: 1:1 nitric acid; acetone; doubly distilled water; N2. "}
+{"context": "Center node: name: Remove oxygen through purging with nitrogen gas of high purity for about 30 min.. duration: 30 min. "}
+{"context": "Center node: name: Wash the obtained products sequentially with distilled water and absolute ethanol several times to remove residual impurities.. atmosphere: distilled water; absolute ethanol. "}
+{"context": "Center node: name: For CuS NSs, use 480.36 mg of Na2S9H2O (2 mmol) instead of Na4SnS414H2O and follow the same procedure as SnO2/CuS NSs synthesis. "}
+{"context": "Center node: name: Surface clean nickel foam (NF) by dilute HCl solution. atmosphere: dilute HCl solution. "}
+{"context": "Center node: name: Wash the product of SnO2/CuS NSs with EtOH/H2O (4:1) and absolute EtOH 3 times. atmosphere: EtOH/H2O (4:1); absolute EtOH. "}
+{"context": "Center node: name: Use the top 13 ml of the supernatant to prepare the coating suspension.. "}
+{"context": "Center node: name: Dry the defect - free and high - quality 2D - crystal dispersion under vacuum and make it into powder.. pressure: vacuum. "}
+{"context": "Center node: name: Partially activate the prepared electrodes in 0.5 mol/l H2SO4 by applying a potential of - 500 mV for 5 min before each measurement of the catalytic activity.. duration: 5 min. atmosphere: 0.5 mol/l H2SO4. "}
+{"context": "Center node: name: Calcinate the mixed powders for 48 h at 940 C in air with a heating and cooling rate of 5 C min-1. temperature: 940 C. duration: 48 h. atmosphere: air. "}
+{"context": "Center node: name: Wash the precursor after the autoclave cools to room temperature. temperature: room temperature. "}
+{"context": "Center node: name: Collect the Ni(OH)2 product after several rinse\u2013centrifugation cycles with deionized water and ethanol.. atmosphere: deionized water; ethanol. "}
+{"context": "Center node: name: Consecutively wash carbon fiber cloth substrates with acetone, 1 M H2SO4, and deionized water under sonication for 2 hours in each solution to thoroughly remove organic residues and other impurities.. duration: 2 hours. atmosphere: acetone; 1 M H2SO4; deionized water. "}
+{"context": "Center node: name: Synthesize GO from graphite powder by modified Hummers method as described previously (Wei et al., 2011). "}
+{"context": "Center node: name: After cooling down the mixture at room temperature, add 0.22 mL of tert - butylnitrite (1 equiv. compared to the quinone).. temperature: room temperature. "}
+{"context": "Center node: name: Immerse the as - produced samples in HCl (5 M) to dissolve the MgO. atmosphere: HCl (5 M). "}
+{"context": "Center node: name: Prepare 40 mg of GO powder and disperse it well in 40 ml of distilled water through sonication.. atmosphere: distilled water. "}
+{"context": "Center node: name: Fabricate the antenna structures and metal contact pads on the graphene sheet by electron beam lithography (EBL), electron beam evaporation (5 nm Pd and 30 nm Au) and lift - off.. "}
+{"context": "Center node: name: Centrifuge and wash with deionized water, then disperse the precipitates in 200 mL of deionized water and sonicate for 2 h under Ar atmosphere.. duration: 2 h. atmosphere: deionized water; Ar atmosphere. "}
+{"context": "Center node: name: Slowly add Solution B to Solution A under magnetic stirring for about 1 h. duration: 1 h. "}
+{"context": "Center node: name: Bring 20 mL of 1 mM HAuCl4 solution to boil in a 50 - mL round - bottom flask equipped with condenser pipe. temperature: boiling point. "}
+{"context": "Center node: name: Seal the mixtures in a vial and heat at 155 C for 12 h in an argon (Ar) atmosphere. temperature: 155 C. duration: 12 h. atmosphere: argon atmosphere. "}
+{"context": "Center node: name: Ex - situ calcine the LDHs/K - LDHs precursors in a muffle furnace at 450 C for 3 h.. temperature: 450 C. duration: 3 h. "}
+{"context": "Center node: name: Exfoliate BP thin films from bulk crystals onto the 90 nm SiO2 on the silicon substrate in the argon - filled glovebox. atmosphere: argon - filled glovebox. "}
+{"context": "Center node: name: Polish the GCEs carefully with 0.3 and subsequently 0.05 mm alumina slurries, and clean by ultrasound in double - distilled water and ethanol for 2 min each time.. duration: 2 min. atmosphere: Double - distilled water; Ethanol. "}
+{"context": "Center node: name: Sonicate the aqueous dispersion of MoSe2 powder in an ice - bath by using tip sonication (Yimaneili, 950W\uff0c25kHz) with 60% amplitude, pulsed for 2s on and 3s off for a total sonication time of 4 h.. duration: 4 h. atmosphere: ice - bath; water. "}
+{"context": "Center node: name: Dry the product in the oven at 60 C.. temperature: 60 C. "}
+{"context": "Center node: name: Use NFC or sodium cholate in water solution to enhance dispersion if needed. atmosphere: water solution. "}
+{"context": "Center node: name: When the autoclave cools to room temperature, collect the as - synthesized orange precipitate.. temperature: room temperature. "}
+{"context": "Center node: name: For static seeding: Flip the AM scaffold upside down 2 hours after seeding and transfer it to a nontreated, 12 - well plate 4 hours after seeding. Culture in proliferation medium (basic medium supplemented with 1 ng mL\u22121 fibroglast growth factor2, 200 M L - Ascorbic acid 2 - phosphate, and 100 U mL\u22121 penicillin - streptomycin).. duration: 2 hours after seeding; 4 hours after seeding. atmosphere: proliferation medium. "}
+{"context": "Center node: name: Add 2.5 mmol Na2HPO412H2O with constant stirring for 1 h. duration: 1 h. "}
+{"context": "Center node: name: Spin - coat as - grown graphene films on copper foil with PMMA at 500 rpm for 5 s and 4000 rpm for 60 s.. duration: 5 s; 60 s. "}
+{"context": "Center node: name: Centrifuge the product of SnO2 NPs at 8000 rpm for 10 min and wash with ethanol 3 times. duration: 10 min. atmosphere: ethanol. "}
+{"context": "Center node: name: Flush the furnace with argon gas for 10 min after heat treatment. duration: 10 min. "}
+{"context": "Center node: name: Synthesize RCND precursor PPA via oxidative polymerization of the deprotected compound. "}
+{"context": "Center node: name: Nucleate graphene islands and enlarge them through collisions of reactive radicals. "}
+{"context": "Center node: name: Prepare solution I by dissolving 21.4 mg Fc - CHO in 1 mL methanol, then add 50 \u03bcL of APTES drop by drop under stirring and agitate for 6 h at room temperature.. temperature: room temperature. duration: 6 h. atmosphere: methanol. "}
+{"context": "Center node: name: Drop aqueous OMo/N solution (0.1, 1.0 or 10.0 mM, 0.1 ml) on the TRG film and dry in the oven at 40 C overnight. temperature: 40 C. duration: overnight. "}
+{"context": "Center node: name: Obtain the precursor after drying the suspension. "}
+{"context": "Center node: name: Calcinate UAP_char and UAWP_char at 475 C for 1 h in the N2 atmosphere. temperature: 475 C. duration: 1 h. atmosphere: N2 atmosphere. "}
+{"context": "Center node: name: Add 1.0 mL of APTMS and homogeneously agitate.. "}
+{"context": "Center node: name: Pre - exfoliate bulk MoS2 with hydrazine (N2H4) at a high temperature, which is oxidized to N2H5+. temperature: high temperature. "}
+{"context": "Center node: name: Separate the black - gray product of CoSe2\u2282PSZ\u2282rGO by filtration and lyophilize it.. "}
+{"context": "Center node: name: Add 200 \u03bcL of sodium citrate (10 mM) solution and stir for 30 min.. duration: 30 min. "}
+{"context": "Center node: name: Heat the crucible in a muffle furnace to 600\u2103 and temper for 3 h.. temperature: 600\u2103. duration: 3 h. "}
+{"context": "Center node: name: Use MoCl5 and Thioacetamide (TAA) as molybdenum and sulfur sources respectively in an in - situ growth solvothermal reaction to induce the growth of 2D 1T phase MoS2 on the surface of O - g - C3N4. atmosphere: solvothermal reaction environment. "}
+{"context": "Center node: name: Transfer the deep red - colored solution into a Teflon - lined stainless steel autoclave and heat for 5 h at 150 C.. temperature: 150 C. duration: 5 h. atmosphere: Teflon - lined stainless steel autoclave. "}
+{"context": "Center node: name: Drop 2 \u03bcL of the mixture on a cleaned GC rotating disk electrode with a diameter of 3 mm. Dry the electrode at 60 C with hot air flow for 24 h.. temperature: 60 C. duration: 24 h. "}
+{"context": "Center node: name: Apply a direct current of 100 to 200 A and keep the discharge voltage around 30 V by controlling the distance between the two electrodes to carry out the DC arc - discharge.. "}
+{"context": "Center node: name: Introduce precursor gases (e.g., CH4, C2H4, H2) into the plasma environment. atmosphere: plasma environment. "}
+{"context": "Center node: name: Isolate the resulting light - blue products by centrifugation, and wash with water and ethanol for several times.. atmosphere: water; ethanol. "}
+{"context": "Center node: name: Sonicate the suspension in an ultrasonic bath for 2 h. duration: 2 h. "}
+{"context": "Center node: name: Stabilize the as - prepared precursor hybrids in air at 250 C for 2 h.. temperature: 250 C. duration: 2 h. atmosphere: air. "}
+{"context": "Center node: name: Press the powder into pellets under the pressure of 300 MPa. pressure: 300 MPa. "}
+{"context": "Center node: name: Add 1 g graphite powder and 1 g NaNO3 to 46 mL H2SO4 solution (98 wt%) in an ice bath and ultrasonicate for 10 min.. temperature: ice bath. duration: 10 min. atmosphere: ice bath; H2SO4 solution. "}
+{"context": "Center node: name: Derive force field parameters of BP from Blankschtein et al.. "}
+{"context": "Center node: name: Incubate 2 g of MoS2 flake with 2 mL hexane solution containing 1.6 M n - buthyllithium for 48 h in an N2 atmosphere.. duration: 48 h. atmosphere: N2 atmosphere. "}
+{"context": "Center node: name: Stir the mixture for 6 h.. duration: 6 h. "}
+{"context": "Center node: name: Scratch off the NVG or VG product from the stainless steel. "}
+{"context": "Center node: name: Add this mixture to 130 mL of 0.15 M H2SO4 to finally obtain an anthraquinone diazonium ions solution (5 mM, N2+ - AQ) in 0.1 M H2SO4 (200 mL).. atmosphere: H2SO4. "}
+{"context": "Center node: name: Inject the freshly prepared NaHTe solution into the cadmium precursor, and heat the mixed solution to reflux at 75 C for 1 h under nitrogen atmosphere to obtain CdTe QDs (5.30 mM).. temperature: 75 C. duration: 1 h. atmosphere: nitrogen atmosphere. "}
+{"context": "Center node: name: Electro - polymerize polypyrrole nanowire array on flexible carbon cloth (PA/CC). "}
+{"context": "Center node: name: Cool the furnace to room temperature under an NH3 flow, and then purge with argon gas before sample removal.. temperature: room temperature. atmosphere: NH3 flow; argon gas. "}
+{"context": "Center node: name: Rapidly add 2 mL of 38.8 mM sodium citrate into the vortex of the boiling HAuCl4 solution under vigorous stirring. temperature: boiling. "}
+{"context": "Center node: name: Wash the obtained product with ethanol. atmosphere: ethanol. "}
+{"context": "Center node: name: sulfur composite materials. entity_role: product. "}
+{"context": "Center node: name: polypyrrole - b - naphthalene sulfonic acid (PPyNSA). entity_role: product. "}
+{"context": "Center node: name: Transition metal dichalcogenides (e.g., MoS2, WS2, MoSe2, WSe2). entity_role: product. concentration: MoS2, WS2, MoSe2, WSe2 etc.. "}
+{"context": "Center node: name: Perform Boc cleavage using trifluoroacetic acid to obtain FA ligand. atmosphere: trifluoroacetic acid. "}
+{"context": "Center node: name: ZnO nanosheet. entity_role: product. form: Nanosheet. concentration: ZnO. "}
+{"context": "Center node: name: Polysiloxane/BN nanosheet hybrid composite. entity_role: product. form: Film. "}
+{"context": "Center node: name: Fe - rectorite composite (e.g., Fe - R - 2). entity_role: product. "}
+{"context": "Center node: name: Carbonize CoNiFe - EDTA precursors under 600 C in Ar for 5 h to obtain FeCoNi@FeNC.. temperature: 600 C. duration: 5 h. atmosphere: Ar. "}
+{"context": "Center node: name: TPU/IL-BP composites. entity_role: product. "}
+{"context": "Center node: name: Synthesize GO by the conventional Hummer's method. "}
+{"context": "Center node: name: Quartz supported epoxidized MWCNTs (SENTs). entity_role: product. "}
+{"context": "Center node: name: 2D nanomaterials with desired lateral size. entity_role: product. form: Flakes. concentration: Varies (e.g., C for graphene, MoS2 for molybdenum disulfide etc.). "}
+{"context": "Center node: name: Place the precursor solution and the rGO/NF substrate in a 100 mL Teflon - lined autoclave and heat at 120 C for 6 h. temperature: 120 C. duration: 6 h. "}
+{"context": "Center node: name: RCNDs (red - emissive carbon nanodots). entity_role: product. form: size below 5 nm with a well - resolved crystal lattice. "}
+{"context": "Center node: name: BTO/CNT composites. entity_role: product. form: Flower - like composed of flaky nanoparticles with CNT embedded. concentration: Bi4Ti3O12/CNT. "}
+{"context": "Center node: name: Use the lyophilization process to obtain the pure and dry porous graphene (PG).. "}
+{"context": "Center node: name: MoS2 nanosheets. entity_role: product. form: nanosheets. concentration: MoS2. "}
+{"context": "Center node: name: N\u2013CoMe2Pc/rGO nanocomposite. entity_role: product. form: nanocomposite. "}
+{"context": "Center node: name: Pb - adsorbed UAW_char (UAWP_char). entity_role: product. "}
+{"context": "Center node: name: Boron nitride nanosheets. entity_role: product. form: Sheet. concentration: BN. "}
+{"context": "Center node: name: Prepare an aqueous suspension of the LDH precursors/pre - synthesized.. atmosphere: water. "}
+{"context": "Center node: name: N, S co - doped carbon bowls (CB, CB - 1S, CB - 3S, CB - 5S). entity_role: product. form: bowl - like. concentration: C, N, S - doped carbon. "}
+{"context": "Center node: name: 3D H - FeP@C@GR. entity_role: product. form: Nanocomposite. concentration: FeP@C@GR. "}
+{"context": "Center node: name: Porous carbon (PA - T). entity_role: product. form: granular. concentration: C (mainly). "}
+{"context": "Center node: name: Graphene nanosheets (GNSs). entity_role: product. form: nanosheets. concentration: C. "}
+{"context": "Center node: name: curved molecular nanographenes (7 - 9). entity_role: product. "}
+{"context": "Center node: name: Li4Ti5O12 nanosheets. entity_role: product. form: nanosheets. concentration: Li4Ti5O12. "}
+{"context": "Center node: name: For Ag - doped PbS quantum dot synthesis, add silver acetate with various molar ratios to PbO (0.0%, 0.1%, 0.5%, 1.0% and 2.0%) into the above - mentioned conventional precursor before pumping and heating.. "}
+{"context": "Center node: name: Highly crystalline and dispersed ZnFe2O4 NPs were prepared via the benzyl alcohol route according to the literature [23].. atmosphere: benzyl alcohol. "}
+{"context": "Center node: name: Carbon fibers with nickel (C/Ni). entity_role: product. form: Fibrous. concentration: C, Ni. "}
+{"context": "Center node: name: Bi2S3 nanorods. entity_role: product. form: nanorods. concentration: Bi2S3. "}
+{"context": "Center node: name: MoS2 nanosheets. entity_role: product. form: nanosheets. concentration: MoS2. "}
+{"context": "Center node: name: Copper oxide nanosheets (CuO NSs). entity_role: product. form: nanosheet. concentration: CuO. "}
+{"context": "Center node: name: Use triethylamine as the template and triethylene glycol as the solvent in a solvothermal system to prepare CDs@AlPO - 5. atmosphere: solvothermal system; triethylene glycol. "}
+{"context": "Center node: name: PANI/graphene electrode. entity_role: precursor. concentration: C6H5NH2 (PANI) + C (graphene). "}
+{"context": "Center node: name: Quickly add small amounts of gold precursor solution into the W2N3 dispersion with vigorous magnetic stirring and react for 10 min.. duration: 10 min. "}
+{"context": "Center node: name: Introduce the Se precursor under TOPSe form to obtain small CQD with a tunable size from 6 to 12 nm, and adjust the temperature (60 to 120 C) and the time of the reaction (1 to 60 min).. temperature: 60 to 120 C. duration: 1 to 60 min. "}
+{"context": "Center node: name: Bare graphitic carbon nitride (g - C3N4). entity_role: product. concentration: g - C3N4. "}
+{"context": "Center node: name: Nb2CTx/Fe3O4. entity_role: product. form: precipitates. concentration: Nb2CTx/Fe3O4. "}
+{"context": "Center node: name: PtNi alloy nanosheets. entity_role: product. form: Sheet-like, porous, composed of polycrystalline grains. concentration: PtNi. "}
+{"context": "Center node: name: PdAg3/CNT. entity_role: product. concentration: PdAg3/CNT. "}
+{"context": "Center node: name: Heat at 180C for 12 h to prepare CCN/SeS2; heat at 155C for 12 h to prepare CCN/S; heat at 260C for 12 h to prepare CCN/Se. temperature: 180C; 155C; 260C. duration: 12 h. "}
+{"context": "Center node: name: Purify the PbS CQDs by precipitation using acetone.. atmosphere: acetone. "}
+{"context": "Center node: name: Black phosphorus (BP). entity_role: product. form: Thin film. concentration: P. "}
+{"context": "Center node: name: H - Fe3O4@C. entity_role: product. form: Nanospheres. concentration: Fe3O4@C. "}
+{"context": "Center node: name: Use the lyophilization process to obtain the pure and dry porous graphene (PG).. "}
+{"context": "Center node: name: For Fe25@NOMC, use pure [FcN][NTf2] as the Fe, N, and C feedstock and synthesize by hard template method.. "}
+{"context": "Center node: name: To grow larger CQD, switch from Se precursor to SeS2 under otherwise identical reaction conditions.. "}
+{"context": "Center node: name: intermediate sample 1. entity_role: intermediate. "}
+{"context": "Center node: name: intermediate sample 4. entity_role: intermediate. "}
+{"context": "Center node: name: intermediate sample 7. entity_role: intermediate. "}
+{"context": "Center node: name: intermediate sample 5. entity_role: intermediate. "}
+{"context": "Center node: name: Synthesize GO from commercial expanded graphite (50 \u03bcm, EC1000) by modified hummers method as described elsewhere.. "}
+{"context": "Center node: name: XPS (X - ray Photoelectron Spectroscopy). entity_role: precursor. "}
+{"context": "Center node: name: Freeze dry to obtain the final product [FNP(B - PgD)].. "}
+{"context": "Center node: name: PtNi alloy nanosheets. entity_role: product. form: Sheet-like, porous, composed of polycrystalline grains. concentration: PtNi. "}
+{"context": "Center node: name: Purify the crude product by flash chromatography on silica gel with petroleum ether/ethyl acetate (10:1) as eluent to afford the pyrazole product.. atmosphere: petroleum ether/ethyl acetate (10:1). "}
+{"context": "Center node: name: Two-layer stacked graphene membranes. entity_role: product. form: Membrane. concentration: C. "}
+{"context": "Center node: name: Place the powders in the alumina boat and pyrolyze at 800 C for 2 h with the heating rate of 2 C min\u22121 under Ar condition to obtain N - Ti3C2@CNTs. For N - Ti3C2, use a similar process but without NiCl2.. temperature: 800 C. duration: 2 h. atmosphere: Ar. "}
+{"context": "Center node: name: NaX nanozeolite. entity_role: product. "}
+{"context": "Center node: name: Bi2O2CO3 (BOC). entity_role: product. purity: high (no peaks of other impurities in XRD). form: ruleless two - dimensional thin - sheet - like. concentration: Bi2O2CO3. "}
+{"context": "Center node: name: Use the lyophilization process to obtain the pure and dry porous graphene (PG).. "}
+{"context": "Center node: name: ZnO nanosheet. entity_role: product. form: Nanosheet. concentration: ZnO. "}
+{"context": "Center node: name: Centrifuge and dry the solid products, then calcine at 400C and expose in an air atmosphere to evolve into CNTs@TiO2. temperature: 400C. atmosphere: air. "}
+{"context": "Center node: name: Use a modified aqueous - phase reduction method to synthesize carbon - nanotube (CNT) supported nanoparticles Pd/CNT, PdAg/CNT, PdAg3/CNT, and Ag/CNT catalysts (20 wt%). atmosphere: aqueous phase. "}
+{"context": "Center node: name: Adsorb Pb using UA_char and UAW_char following the procedure described in the MethodsX article to obtain UAP_char and UAWP_char respectively. "}
+{"context": "Center node: name: Monolayer nanosheets MoS2. entity_role: product. form: monolayer nanosheets. concentration: MoS2. "}
+{"context": "Center node: name: Co3O4/Pd(100). entity_role: product. "}
+{"context": "Center node: name: Titanium oxide crystallites dispersed with CoOx clusters (Co - TiO2). entity_role: product. form: crystallites. "}
+{"context": "Center node: name: Edge-functionalized acetylene black - sulfur (FAB - S) composite. entity_role: product. concentration: C - S. "}
+{"context": "Center node: name: Mix g - C3N4 powder in the \u03b1 - Fe2O3 growth solution before the hydrothermal process and repeat the same procedure as for \u03b1 - Fe2O3 synthesis.. "}
+{"context": "Center node: name: Sulfurize the pre - deposited Mo samples with heat treatment to generate MoS2 film. "}
+{"context": "Center node: name: Synthesize GO from commercial expanded graphite (50 \u03bcm, EC1000) by modified hummers method as described elsewhere.. "}
+{"context": "Center node: name: Graphitic carbon nitride (g - C3N4). entity_role: product. concentration: g - C3N4. "}
+{"context": "Center node: name: Grow a large area graphene sheet by atmospheric pressure chemical vapor deposition (CVD).. pressure: atmospheric pressure. "}
+{"context": "Center node: name: Mix g - C3N4 powder in the \u03b1 - Fe2O3 growth solution before the hydrothermal process and repeat the same procedure as for \u03b1 - Fe2O3 synthesis.. "}
+{"context": "Center node: name: Graphene nanosheets (GNSs). entity_role: product. form: nanosheets. concentration: C. "}
+{"context": "Center node: name: Freestanding 2D porous Pd nanosheets. entity_role: product. form: nanosheets. concentration: Pd. "}
+{"context": "Center node: name: DSSC test cell. entity_role: product. form: Cell. "}
+{"context": "Center node: name: Centrifugate, wash and dry the obtained solution at 50 C to obtain the Pt/Ti3C2Tx catalyst.. temperature: 50 C. "}
+{"context": "Center node: name: Fe3O4 - CNTs composite. entity_role: product. concentration: Fe3O4 - C. "}
+{"context": "Center node: name: BTO/CNT composites. entity_role: product. form: Flower - like composed of flaky nanoparticles with CNT embedded. concentration: Bi4Ti3O12/CNT. "}
+{"context": "Center node: name: Dry the SnO2\u2013graphene nanocomposite in an oven at 60 C for 2 h.. temperature: 60 C. duration: 2 h. atmosphere: oven. "}
+{"context": "Center node: name: DV RdRp recombinant protein. entity_role: product. "}
+{"context": "Center node: name: Ni-doped MoS2 nanoparticles (Ni-MoS2 NPs). entity_role: product. form: nanoparticles. concentration: Ni-MoS2. "}
+{"context": "Center node: name: Synthesize bulk g-C3N4 powder by thermal condensation of melamine under air atmosphere at 823 K with a heating rate of 2 K min-1 for 4 h.. temperature: 823 K. duration: 4 h. atmosphere: air atmosphere. "}
+{"context": "Center node: name: ZnO - CuO nanocomposites. entity_role: product. "}
+{"context": "Center node: name: Fe3+NiMoC. entity_role: product. "}
+{"context": "Center node: name: ZnO nanosheet. entity_role: product. form: Nanosheet. concentration: ZnO. "}
+{"context": "Center node: name: Fe2+NiMoC. entity_role: product. "}
+{"context": "Center node: name: Calcinate 2D - Co - TiO2 precursor at 1000 C in H2/Ar for 10 min and cool down to room temperature immediately. temperature: 1000 C. duration: 10 min. atmosphere: H2/Ar. "}
+{"context": "Center node: name: ZnO - CuO/N - rGO composite. entity_role: product. "}
+{"context": "Center node: name: SnS2/TiO2-2 (BST-2). entity_role: product. form: Ball-like. concentration: SnS2/TiO2. "}
+{"context": "Center node: name: Fabricate melon powders by thermally decomposing melamine (C3H6N6) at 550 C for 4 h.. temperature: 550 C. duration: 4 h. "}
+{"context": "Center node: name: Optionally, anneal the nanosheets (450 C for TiO2 and 300 C for ZnO) to examine the crystal habit and extent of crystallization. temperature: 450 C; 300 C. "}
+{"context": "Center node: name: Thermally reduced graphene nanostructure (T - GNS). entity_role: product. form: Sponge - like. concentration: C. "}
+{"context": "Center node: name: For TiO2(0 0 1) microspheres, calcinate TiO2(0 0 1)/C microspheres in air at 550 C for 5 h to remove the glucose - derived carbonaceous species. temperature: 550 C. duration: 5 h. atmosphere: air. "}
+{"context": "Center node: name: Perform direct carbonization under N2.. atmosphere: N2. "}
+{"context": "Center node: name: Freeze dry to obtain the final product [FNP(HA - D)].. "}
+{"context": "Center node: name: Perform a 1000 times\u2019 bending test on the W2C@WC1-x/Mo film on CC to evaluate the adhesion performance.. "}
+{"context": "Center node: name: Hot - press the fabricated TPU/IL - BP composites into sheets of appropriate size under 10 MPa at 200 C for 10 min. temperature: 200 C. duration: 10 min. pressure: 10 MPa. "}
+{"context": "Center node: name: Dry the films in air for several hours to ensure the two graphene layers adhere tightly.. duration: several hours. atmosphere: air. "}
+{"context": "Center node: name: Phosphatize the NiNb oxide with 0.2 g of red phosphorus in a nitrogen environment at 550 C for 2 h to obtain Ni12P5 - Ni4Nb5P4. temperature: 550 C. duration: 2 h. atmosphere: nitrogen. "}
+{"context": "Center node: name: Add 0.1 g graphite oxide to 400 mL DI water and ultrasonicate for 30 min to exfoliate GO layers.. duration: 30 min. atmosphere: DI water. "}
+{"context": "Center node: name: Calcinate the obtained precursors in a tube furnace at 300 C for 1 h in Ar to obtain the final products.. temperature: 300 C. duration: 1 h. atmosphere: Ar. "}
+{"context": "Center node: name: Heat the mixture at 80 C to obtain the CDs@PU composites. temperature: 80 C. "}
+{"context": "Center node: name: For Fe5@NOMC, treat the carbon@silica composite with 10 wt% HF aqueous solution after synthesis by hard template method.. "}
+{"context": "Center node: name: Cool the tube furnace down to room temperature and flush with Ar before sample removal.. temperature: room temperature. "}
+{"context": "Center node: name: Obtain porous graphene sheet with wavy shape after removing PMMA in hot acetone at 50 C.. temperature: 50 C. atmosphere: acetone. "}
+{"context": "Center node: name: Separate the resultant product (FGO1) by filtration and rinse copiously with THF and water, then dry in a hot air oven at 80 C. temperature: 80 C. atmosphere: THF; water. "}
+{"context": "Center node: name: Sulfurize the pre - deposited Mo samples with heat treatment to generate MoS2 film. "}
+{"context": "Center node: name: Incorporate the prepared CDs into the reaction mixture of ZIF - 8. "}
+{"context": "Center node: name: Use argon gas in the milling process to produce BN nanoparticles; use ammonia gas as the milling atmosphere to exfoliate the BN nanosheets.. atmosphere: Argon gas; Ammonia gas. "}
+{"context": "Center node: name: Saturate the electrolyte with CO2 before the electrolysis experiment.. "}
+{"context": "Center node: name: Wash the product with water and dry it to collect the zinc - iron\u2013nitrogen doped carbon (FeZnNC).. atmosphere: water. "}
+{"context": "Center node: name: Add the as - prepared Nb2CTx to the above solution and vigorously stir for 60 min.. duration: 60 min. "}
+{"context": "Center node: name: Reduced graphene oxide/Copper composite (RGO/Cu). entity_role: product. form: layer - by - layer, sandwich - like, or homogeneous structure. "}
+{"context": "Center node: name: Precisely record the weight of carbon fiber cloth electrodes before and after reaction using an Ohaus analytical balance to calculate the actual catalyst - loading amount.. "}
+{"context": "Center node: name: Dry the films in air for several hours to ensure the two graphene layers adhere tightly.. duration: several hours. atmosphere: air. "}
+{"context": "Center node: name: For G/MnO2/WO3 nanocomposite synthesis: Employ 1 M H2SO4 and 0.45 M Mn(OAc)2 as the electrolyte, with gentle stirring (200 rpm) for 1 h. During the simultaneous graphite exfoliation process, add 4 mM Na2WO42H2O dropwise into the electrolytic bath solution over the same period of time.. duration: 1 h. atmosphere: electrolytic bath solution. "}
+{"context": "Center node: name: Wash the generated porous graphene (PG) with deionized water for several times.. atmosphere: deionized water. "}
+{"context": "Center node: name: Perform a 1000 times\u2019 bending test on the W2C@WC1-x/Mo film on CC to evaluate the adhesion performance.. "}
+{"context": "Center node: name: Mix g - C3N4 powder in the \u03b1 - Fe2O3 growth solution before the hydrothermal process and repeat the same procedure as for \u03b1 - Fe2O3 synthesis.. "}
+{"context": "Center node: name: Purify the PbS CQDs by precipitation using acetone.. atmosphere: acetone. "}
+{"context": "Center node: name: Calcinate the obtained precursors in a tube furnace at 300 C for 1 h in Ar to obtain the final products.. temperature: 300 C. duration: 1 h. atmosphere: Ar. "}
+{"context": "Center node: name: Collect the final product (AgNPs - GCN) by repeated centrifugation using excess de - ionized water.. atmosphere: de - ionized water. "}
+{"context": "Center node: name: Graphene Nanoribbons (GNRs). entity_role: product. form: Ribbon. concentration: C. "}
+{"context": "Center node: name: Vacuum - dry the product for 12 h.. duration: 12 h. "}
+{"context": "Center node: name: After Cu3VSe4 nanosheet formation, upon cooling, add a mixture of CHCl3 and C2H5OH (V:V, 1:3). Collect the precipitated Cu3VSe4 nanosheets by centrifugation. Purify the product by washing twice with a mixture of CHCl3 and C2H5OH (V:V, 1:3). Dry the precipitate overnight in a vacuum oven.. duration: overnight. atmosphere: mixture of CHCl3 and C2H5OH (V:V, 1:3); vacuum. "}
+{"context": "Center node: name: Dry the resulting product at 80\u2103 for 12h in a vacuum drying oven. temperature: 80\u2103. duration: 12h. "}
+{"context": "Center node: name: Wash the MIP or NIP sensors with 2 mL ethanol for 5 min to remove the imprinting molecules or the adsorbates within or on the surface of the imprinted film.. duration: 5 min. atmosphere: ethanol. "}

@@ -1,0 +1,32 @@
+{
+  "num_samples": 3075,
+  "task_counts": {
+    "A1_node_attribute": 303,
+    "A2_activity_tools": 1630,
+    "B1_product_precursor_tracing": 346,
+    "B2_intermediate_pre_ops": 14,
+    "C1_tool_constrained_alternative": 11,
+    "C1b_tool_constrained_infeasible": 301,
+    "C2_temp_constrained_feasibility": 1,
+    "C2b_temp_constrained_infeasible": 134,
+    "C3_causal_predecessor_step": 335
+  },
+  "difficulty_counts": {
+    "easy": 1933,
+    "medium": 360,
+    "hard": 782
+  },
+  "splits": {
+    "train": 2460,
+    "dev": 307,
+    "test": 308
+  },
+  "graph_stats": {
+    "num_nodes": 4514,
+    "num_edges": 10826
+  },
+  "mcq": {
+    "num_mcq_samples": 3075,
+    "mcq_choices": 4
+  }
+}
